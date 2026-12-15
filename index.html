@@ -1,16 +1,125 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dark Matter Network</title>
+<title>Dark Matter Network | Capital raising and defense advisory</title>
+<meta name="description" content="Dark Matter Network helps American defense and technology companies raise capital, find strategic partners and pursue federal contracts. Founded by Elizabeth Haney.">
+<link rel="canonical" href="https://darkmatternet.com/">
 <link rel="icon" href="seal.png">
 <style>
-body{margin:0;background:#050507;color:#eee;display:grid;min-height:100svh;place-items:center;text-align:center;overflow-x:hidden}
-body:before{content:"";position:fixed;top:-24vmin;right:-23vmin;width:75vmin;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 65% 30%,#050507 52%,#35363e 69%,#d5dae2 73%,#23242a 75%);box-shadow:-1px 1px 1px #bbb,-10px 10px 90px #adbada26;z-index:-1}
-main{padding:2rem;background:radial-gradient(ellipse,#050507 20%,transparent 72%)}
-img{width:min(180px,36vw)}
-h1{font:normal clamp(3rem,7vw,7rem)/1 Georgia,serif;letter-spacing:-.055em;margin:.45em 0}
-p{font:12px/1.8 monospace;color:#c2c6cd;letter-spacing:.18em;text-transform:uppercase}
+* { box-sizing:border-box }
+:root { color-scheme:dark; --white:#f5f5f6; --silver:#c1c6cf; --line:#363942; --black:#06070b }
+body { margin:auto; width:min(86%,1240px); background:var(--black); color:var(--white); font:16px/1.6 'Helvetica Neue',Arial,sans-serif }
+a { color:inherit; text-decoration:none }
+a:hover { text-decoration:underline; text-underline-offset:.3em }
+a:focus-visible { outline:2px solid #c4d9ff; outline-offset:5px }
+header,nav,footer,.button { display:flex; align-items:center; justify-content:space-between }
+header,footer { padding:18px 0; font-size:15px }
+header { border-bottom:1px solid var(--line) }
+header img { display:block; width:68px; height:auto }
+nav { gap:clamp(22px,3.5vw,56px) }
+nav a,footer a { padding:10px 0 }
+.hero { position:relative; isolation:isolate; padding:clamp(70px,7.4vw,108px) 0 }
+.space { position:absolute; inset:0 calc((100% - 100vw)/2); overflow:hidden; z-index:-1; pointer-events:none; background:radial-gradient(ellipse 48% 70% at 77% 46%, #1b202d 0%, transparent 92%) }
+.sky { width:100%; height:100%; position:absolute }
+.orbit { position:absolute; width:min(59%,840px); right:-1%; top:50%; transform:translateY(-50%) }
+.kicker,h2 { color:var(--silver); text-transform:uppercase; font:12px/1.6 'SFMono-Regular',Consolas,monospace; letter-spacing:.16em; margin:0 }
+h1,h3 { font:400 clamp(71px,8.3vw,124px)/.96 'Times New Roman',Georgia,serif; letter-spacing:-.055em; margin:.21em 0 .24em -.035em }
+p { margin:0; color:var(--silver) }
+.lead { max-width:min(46%,46ch); font-size:clamp(17px,1.42vw,21px) }
+.button { display:inline-flex; gap:34px; border-radius:40px; background:var(--white); color:#08090c; font-size:15px; padding:13px 22px; margin-top:30px }
+.button:hover { background:#cbd6e7; text-decoration:none }
+#work { border-top:1px solid var(--line); padding:48px 0 56px }
+.columns { display:grid; grid-template-columns:repeat(3,1fr); gap:5% }
+h3 { margin:24px 0 12px; font-size:clamp(26px,2.55vw,38px); line-height:1.12; letter-spacing:-.035em }
+footer { border-top:1px solid var(--line); flex-wrap:wrap; gap:4px 20px; color:var(--silver) }
+footer a { color:var(--white) }
+@media(max-width:800px) {
+  body { width:88% }
+  header { padding:12px 0 }
+  header img { width:53px }
+  nav,footer { font-size:14px }
+  .hero { padding:clamp(208px,58vw,330px) 0 44px }
+  .space { background:radial-gradient(ellipse 76% 38% at 63% 21%,#1b202d,transparent) }
+  .orbit { width:min(106%,575px); top:clamp(96px,28vw,155px); right:50%; transform:translate(50%,-50%) }
+  .kicker,h2 { font-size:10px; letter-spacing:.12em }
+  h1 { font-size:clamp(48px,15.1vw,95px); margin:.3em 0 .35em -.03em }
+  .lead { max-width:46ch }
+  .columns { display:block }
+  h3 { font-size:30px; margin:30px 0 8px }
+  #work { padding:34px 0 42px }
+}
 </style>
-<body><main><img src="seal.png" alt=""><h1>Dark Matter Network</h1><p>Website coming soon</p></main></body>
+</head>
+<body>
+<header>
+  <img src="seal.png" width="68" height="68" alt="Dark Matter">
+  <nav aria-label="Main"><a href="#work">Our work</a><a href="mailto:ceo.darkmatter@gmail.com">Contact <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main>
+  <section class="hero" aria-labelledby="company">
+    <div class="space" aria-hidden="true">
+      <svg class="sky" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="stars" width="379" height="253" patternUnits="userSpaceOnUse">
+            <g fill="#cbd7ec" opacity=".6">
+              <circle cx="35" cy="83" r=".65"/><circle cx="192" cy="131" r="1"/><circle cx="353" cy="206" r=".6"/>
+              <circle cx="133" cy="35" r=".65"/><circle cx="88" cy="217" r=".8"/><circle cx="257" cy="102" r=".6"/>
+              <circle cx="318" cy="55" r=".8"/><circle cx="78" cy="156" r=".5"/><circle cx="268" cy="240" r=".7"/>
+            </g>
+          </pattern>
+          <linearGradient id="fade"><stop stop-color="black"/><stop offset="1" stop-color="white"/></linearGradient>
+          <mask id="haze"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#stars)" mask="url(#haze)"/>
+      </svg>
+      <svg class="orbit" viewBox="0 0 760 620" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="halo">
+            <stop offset=".48" stop-color="#c5dcff" stop-opacity=".48"/><stop offset=".68" stop-color="#819dcb" stop-opacity=".2"/><stop offset="1" stop-color="#627ba2" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="planet" cx=".35" cy=".64" r=".65">
+            <stop stop-color="#06070b"/><stop offset=".61" stop-color="#090b11"/><stop offset=".82" stop-color="#171c28"/>
+            <stop offset=".94" stop-color="#414e63"/><stop offset=".989" stop-color="#a8bbd4"/><stop offset="1" stop-color="#f4fbff"/>
+          </radialGradient>
+          <linearGradient id="edge" x1=".2" y1=".8" x2=".8" y2=".2">
+            <stop stop-color="#232938"/><stop offset=".7" stop-color="#75849d"/><stop offset="1" stop-color="#fcfdff"/>
+          </linearGradient>
+          <radialGradient id="glint"><stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+        </defs>
+        <circle cx="436" cy="255" r="313" fill="url(#halo)"/>
+        <g transform="translate(386 310) rotate(-19)" fill="none">
+          <ellipse rx="346" ry="89" stroke="#aebfd8" stroke-width="1.4"/>
+          <ellipse rx="373" ry="109" stroke="#8294ad" opacity=".4"/>
+          <circle r="196" fill="url(#planet)" stroke="url(#edge)" stroke-width="2" transform="rotate(19)"/>
+          <path d="M-346 0a346 89 0 0 0 692 0" stroke="#dae6fa" stroke-width="1.6"/>
+          <path d="M-373 0a373 109 0 0 0 746 0" stroke="#a8bbd4" opacity=".45"/>
+          <circle cx="-280" cy="-52.3" r="6" fill="#cedcf1"/>
+          <circle cx="128" cy="82.7" r="7" fill="#edf2fe"/>
+          <circle cx="294" cy="-46.9" r="4" fill="white"/>
+          <circle cx="128" cy="82.7" r="21" fill="url(#glint)" opacity=".4"/>
+          <circle cx="-280" cy="-52.3" r="18" fill="url(#glint)" opacity=".35"/>
+        </g>
+      </svg>
+    </div>
+    <p class="kicker">Capital raising &amp; defense advisory</p>
+    <h1 id="company">Dark Matter<br>Network</h1>
+    <p class="lead">We connect American defense and technology companies with investors, strategic partners and federal contracting opportunities.</p>
+    <a class="button" href="mailto:ceo.darkmatter@gmail.com">Start a conversation <span aria-hidden="true">↗</span></a>
+  </section>
+  <section id="work" aria-labelledby="work-title">
+    <h2 id="work-title">Our work</h2>
+    <div class="columns">
+      <article><h3>Capital raising</h3><p>We help founders explain what their technology can do, how much funding they need and what that capital will make possible.</p></article>
+      <article><h3>Strategic partnerships</h3><p>We introduce teams working in quantum technology, space systems and critical minerals to companies with complementary expertise.</p></article>
+      <article><h3>Defense contracting</h3><p>We help companies find federal opportunities that fit their capabilities and identify partners for joint bids.</p></article>
+    </div>
+  </section>
+</main>
+<footer>
+  <span>Founded by <a href="https://elizabethhaney.com/">Elizabeth Haney <span aria-hidden="true">↗</span></a></span>
+  <a href="mailto:ceo.darkmatter@gmail.com">ceo.darkmatter@gmail.com</a>
+</footer>
+</body>
 </html>
